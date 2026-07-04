@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First project</title>
+    <link rel="stylesheet" href="style8.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Tagesschrift&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!--navbar-->
+
+    <nav class="navbar">
+        <h1 class="text1">PORTFOLIO</h1>
+        <div class="navbar-links">
+            <p class="navbar-link"><a href="home.html">Home</a></p>
+            <p class="navbar-link"><a href="explor.html">Explore</a></p>
+            <p class="navbar-link"><a href="contact.html">Contact </a></p>
+        </div>
+    </nav>
+    <section>
+        <h1 class="title1">FIRST PROJECT</h1>
+        <img src="P2.jpg" alt="photo" class="heroimage">
+        <h3 class="title2">Responsive Portfolio Website</h3>
+        <div>
+            <p class="para">This front-end project was built using
+                HTML, CSS, and JavaScript, focusing on
+                responsive design and clean layout
+                structure. It demonstrates my ability to
+                create user-friendly interfaces with
+                attention to visual balance and usability.
+            </p>
+        </div>
+    </section>
+     <div class="buttons">
+        <button class="button1" onclick="goback()">←Back</button>
+        <button class="button2" onclick="gonext()">→Next</button>
+    </div>
+ <h5 class="bottomleft">Mathankumar J</h5>
+  <h5 class="bottomright">www.myportfolio.com</h5>
+    <script>
+     function goback(){
+        window.location.href="projectportfolio.html"
+    }
+    function gonext()
+    {
+        window.location.href="contact.html"
+        
+    }
+  </script>
+</body>
